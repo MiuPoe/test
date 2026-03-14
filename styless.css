@@ -1,0 +1,24 @@
+.car {
+    width: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+.header {
+    background: #d96565;
+    color: white;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-section {
+    gap: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.
+
